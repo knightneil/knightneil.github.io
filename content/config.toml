@@ -1,11 +1,11 @@
 [site]
-title = "Danni Chen"
+title = "[Your Name]"
 description = "Personal academic homepage."
 favicon = "/favicon.svg"
 last_updated = "May 29, 2026"
 
 [author]
-name = "Danni Chen"
+name = "[Your Name]"
 title = "PhD Student"
 institution = "Xiamen University"
 avatar = "/bio.jpg"
@@ -19,7 +19,7 @@ location_url = "https://maps.google.com"
 location_details = []
 google_scholar = ""
 orcid = ""
-github = "https://github.com/mcchen"
+github = "https://github.com/knightneil"
 linkedin = ""
 
 [features]
