@@ -1,0 +1,49 @@
+[site]
+title = "Danni Chen"
+description = "个人学术主页。"
+last_updated = "2026年5月29日"
+
+[author]
+name = "Danni Chen"
+title = "博士生"
+institution = "厦门大学"
+
+[social]
+location = "中国厦门"
+location_details = []
+
+[[navigation]]
+title = "关于我"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "论文"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "教学"
+type = "page"
+target = "teaching"
+href = "/teaching"
+
+[[navigation]]
+title = "奖项"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "服务"
+type = "page"
+target = "services"
+href = "/services"
+
+[[navigation]]
+title = "简历"
+type = "page"
+target = "cv"
+href = "/cv"
